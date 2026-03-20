@@ -1,0 +1,74 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Core", "src/Flowbee.Core/Flowbee.Core.csproj", "{A1B2C3D4-0001-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sources.Kafka", "src/Flowbee.Sources.Kafka/Flowbee.Sources.Kafka.csproj", "{A1B2C3D4-0002-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Serialization.Protobuf", "src/Flowbee.Serialization.Protobuf/Flowbee.Serialization.Protobuf.csproj", "{A1B2C3D4-0003-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sinks.Console", "src/Flowbee.Sinks.Console/Flowbee.Sinks.Console.csproj", "{A1B2C3D4-0004-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sinks.MongoDB", "src/Flowbee.Sinks.MongoDB/Flowbee.Sinks.MongoDB.csproj", "{A1B2C3D4-0005-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sinks.EfCore", "src/Flowbee.Sinks.EfCore/Flowbee.Sinks.EfCore.csproj", "{A1B2C3D4-0006-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sinks.Postgres", "src/Flowbee.Sinks.Postgres/Flowbee.Sinks.Postgres.csproj", "{A1B2C3D4-0007-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sinks.Email", "src/Flowbee.Sinks.Email/Flowbee.Sinks.Email.csproj", "{A1B2C3D4-0008-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Sample.KafkaToMongo", "samples/Flowbee.Sample.KafkaToMongo/Flowbee.Sample.KafkaToMongo.csproj", "{A1B2C3D4-0009-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowbee.Core.Tests", "tests/Flowbee.Core.Tests/Flowbee.Core.Tests.csproj", "{A1B2C3D4-0010-0000-0000-000000000000}"
+EndProject
+
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {A1B2C3D4-0001-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0001-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0001-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0001-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0002-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0002-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0002-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0002-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0003-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0003-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0003-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0003-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0004-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0004-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0004-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0004-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0005-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0005-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0005-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0005-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0006-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0006-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0006-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0006-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0007-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0007-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0007-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0007-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0008-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0008-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0008-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0008-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0009-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0009-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0009-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0009-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A1B2C3D4-0010-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A1B2C3D4-0010-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A1B2C3D4-0010-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A1B2C3D4-0010-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

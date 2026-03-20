@@ -1,0 +1,44 @@
+# Build output
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docobj
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Local offset files written by KafkaSource
+flowbee_offsets.json
+flowbee_offsets.db
+flowbee_offsets.db-shm
+flowbee_offsets.db-wal
+
+# Environment / secrets
+.env
+*.env
+appsettings.Local.json
+appsettings.*.local.json
+
+# OS
+.DS_Store
+Thumbs.db

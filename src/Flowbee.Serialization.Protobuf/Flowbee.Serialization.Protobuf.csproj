@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Flowbee.Serialization.Protobuf</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Google.Protobuf" Version="3.26.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Flowbee.Core\Flowbee.Core.csproj" />
+  </ItemGroup>
+</Project>

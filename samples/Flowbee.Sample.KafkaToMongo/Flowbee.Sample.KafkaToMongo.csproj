@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Flowbee.Sample.KafkaToMongo</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Google.Protobuf" Version="3.26.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Flowbee.Core\Flowbee.Core.csproj" />
+    <ProjectReference Include="..\..\src\Flowbee.Sources.Kafka\Flowbee.Sources.Kafka.csproj" />
+    <ProjectReference Include="..\..\src\Flowbee.Serialization.Protobuf\Flowbee.Serialization.Protobuf.csproj" />
+    <ProjectReference Include="..\..\src\Flowbee.Sinks.MongoDB\Flowbee.Sinks.MongoDB.csproj" />
+    <ProjectReference Include="..\..\src\Flowbee.Sinks.Console\Flowbee.Sinks.Console.csproj" />
+  </ItemGroup>
+</Project>
